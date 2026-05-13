@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.gabrielligabriel.trabajo_tp1.app-debug-31:/layout_activity_registro.xml.flat",
+        "source": "com.gabrielligabriel.trabajo_tp1.app-main-33:/layout/activity_registro.xml"
+    },
+    {
+        "merged": "com.gabrielligabriel.trabajo_tp1.app-debug-31:/layout_item_carrito.xml.flat",
+        "source": "com.gabrielligabriel.trabajo_tp1.app-main-33:/layout/item_carrito.xml"
+    },
+    {
+        "merged": "com.gabrielligabriel.trabajo_tp1.app-debug-31:/layout_activity_menu.xml.flat",
+        "source": "com.gabrielligabriel.trabajo_tp1.app-main-33:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "com.gabrielligabriel.trabajo_tp1.app-debug-31:/layout_activity_login.xml.flat",
+        "source": "com.gabrielligabriel.trabajo_tp1.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\game\\.gradle\\daemon\\8.6\\com.gabrielligabriel.trabajo_tp1.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\game\\.gradle\\daemon\\8.6\\com.gabrielligabriel.trabajo_tp1.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.gabrielligabriel.trabajo_tp1.app-debug-31:/layout_activity_carrito.xml.flat",
+        "source": "com.gabrielligabriel.trabajo_tp1.app-main-33:/layout/activity_carrito.xml"
+    },
+    {
+        "merged": "com.gabrielligabriel.trabajo_tp1.app-debug-31:/layout_item_producto.xml.flat",
+        "source": "com.gabrielligabriel.trabajo_tp1.app-main-33:/layout/item_producto.xml"
+    }
+]
