@@ -79,7 +79,65 @@ El APK compilado se genera en:
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-## Ejecución / Instalación en dispositivo
+## Ejecución en Emulador Android (Celular Virtual)
+
+### 1. Listar emuladores disponibles
+
+```bash
+C:\Users\game\AppData\Local\Android\Sdk\emulator\emulator -list-avds
+```
+
+### 2. Iniciar el emulador
+
+```bash
+C:\Users\game\AppData\Local\Android\Sdk\emulator\emulator -avd Pixel_9a
+```
+
+(Reemplazar `Pixel_9a` por el nombre del AVD que quieras usar)
+
+### 3. Verificar que el emulador está conectado
+
+```bash
+C:\Users\game\AppData\Local\Android\Sdk\platform-tools\adb devices
+```
+
+Debe aparecer algo como `emulator-5554   device`.
+
+### 4. Compilar la app
+
+```bash
+.\gradlew.bat assembleDebug
+```
+
+### 5. Instalar manualmente el APK en el emulador
+
+```bash
+adb install -r app\build\outputs\apk\debug\app-debug.apk
+```
+
+### 6. Abrir la app
+
+```bash
+adb shell am start -n com.gabrielligabriel.trabajo_tp1/.LoginActivity
+```
+
+O buscá la app en el launcher del emulador.
+
+### Solución si el emulador no responde
+
+Si `adb devices` muestra `offline` o no aparece nada:
+
+```bash
+adb kill-server
+adb start-server
+adb devices
+```
+
+Esperá a ver la pantalla de inicio del emulador antes de instalar.
+
+---
+
+## Ejecución en dispositivo físico (USB)
 
 ### 1. Conectar dispositivo
 
@@ -98,16 +156,12 @@ Debe aparecer tu dispositivo en la lista.
 ### 3. Instalar el APK
 
 ```bash
-adb install app/build/outputs/apk/debug/app-debug.apk
+.\gradlew.bat installDebug
 ```
 
 ### 4. Ejecutar la app
 
-La app aparecerá en el launcher del celular como **Entregable1Movil**. Al abrirla:
-
-- Se muestra un título: "Trabajo TP1 - Desarrollo Móvil"
-- Un botón "Saludar"
-- Al presionar el botón aparece un Toast: "¡Hola! Bienvenido a mi primera app"
+La app aparecerá en el launcher del celular.
 
 ## Comandos útiles
 

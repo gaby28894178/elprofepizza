@@ -1,4 +1,4 @@
-#Wed May 13 00:33:37 ART 2026
+#Thu May 14 20:52:35 ART 2026
 base.0=C\:\\Users\\game\\Desktop\\Movil-1-Upateco\\Movil-1\\Entregable-1-movil\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=C\:\\Users\\game\\Desktop\\Movil-1-Upateco\\Movil-1\\Entregable-1-movil\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=C\:\\Users\\game\\Desktop\\Movil-1-Upateco\\Movil-1\\Entregable-1-movil\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\1\\classes.dex

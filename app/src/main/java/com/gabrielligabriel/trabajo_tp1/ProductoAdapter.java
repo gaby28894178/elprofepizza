@@ -62,4 +62,12 @@ public class ProductoAdapter extends RecyclerView.Adapter<ProductoAdapter.ViewHo
         Button btnAgregar;
 
         ViewHolder(View itemView) {
-            super(item
+            super(itemView);
+            ivIcono = itemView.findViewById(R.id.ivProductoIcono);
+            tvNombre = itemView.findViewById(R.id.tvProductoNombre);
+            tvDescripcion = itemView.findViewById(R.id.tvProductoDescripcion);
+            tvPrecio = itemView.findViewById(R.id.tvProductoPrecio);
+            btnAgregar = itemView.findViewById(R.id.btnAgregarCarrito);
+        }
+    }
+}

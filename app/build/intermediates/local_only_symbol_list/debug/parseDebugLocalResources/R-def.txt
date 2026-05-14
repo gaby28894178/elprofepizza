@@ -1,5 +1,13 @@
 R_DEF: Internal format may change without notice
 local
+drawable ic_empanada
+drawable ic_ensalada
+drawable ic_gaseosa
+drawable ic_hamburguesa
+drawable ic_lomo
+drawable ic_milanesa
+drawable ic_papas
+drawable ic_pizza
 id btnAgregarCarrito
 id btnCerrarSesion
 id btnConfirmarPedido
@@ -13,6 +21,7 @@ id etConfirmPassword
 id etEmail
 id etNombre
 id etPassword
+id ivProductoIcono
 id rvCarrito
 id rvProductos
 id tvBienvenida

@@ -13,6 +13,15 @@
         android:layout_height="wrap_content"
         android:padding="12dp">
 
+        <ImageView
+            android:id="@+id/ivProductoIcono"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Ícono del producto"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
         <TextView
             android:id="@+id/tvProductoNombre"
             android:layout_width="0dp"
@@ -20,8 +29,9 @@
             android:text="Producto"
             android:textSize="16sp"
             android:textStyle="bold"
+            android:layout_marginStart="12dp"
             app:layout_constraintEnd_toStartOf="@id/tvProductoPrecio"
-            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivProductoIcono"
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
@@ -31,9 +41,10 @@
             android:text="Descripción"
             android:textSize="13sp"
             android:textColor="#666666"
+            android:layout_marginStart="12dp"
             android:layout_marginTop="4dp"
             app:layout_constraintEnd_toStartOf="@id/tvProductoPrecio"
-            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivProductoIcono"
             app:layout_constraintTop_toBottomOf="@id/tvProductoNombre" />
 
         <TextView
